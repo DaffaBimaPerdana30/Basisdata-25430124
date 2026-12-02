@@ -1,5 +1,5 @@
 -- ==============================================================
--- MODUL 10     : Skrip Kueri Relasional (JOIN) & LAPORAN RINGKASAN (MILESTONE PROYEK 10)
+-- MODUL 9      : Skrip Kueri Relasional (JOIN) & LAPORAN RINGKASAN (MILESTONE PROYEK 10)
 -- Database     : perpus_124
 -- Mahasiswa    : Daffa Bima Perdana
 -- NIM          : 25430124  
